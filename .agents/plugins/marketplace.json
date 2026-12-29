@@ -15,6 +15,18 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Workflow"
+    },
+    {
+      "name": "shot-picker",
+      "source": {
+        "source": "local",
+        "path": "./shot-picker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }

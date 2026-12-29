@@ -1,0 +1,18 @@
+{
+  "name": "shot-picker",
+  "version": "1.0.0",
+  "description": "初筛本地照片与视频，按场景归组，定位动作时间点，标星并导出选片清单。",
+  "skills": [
+    {
+      "name": "shot-picker",
+      "path": "./skills/shot-picker/SKILL.md"
+    }
+  ],
+  "keywords": [
+    "photography",
+    "video",
+    "culling",
+    "contact-sheet"
+  ],
+  "category": "Productivity"
+}

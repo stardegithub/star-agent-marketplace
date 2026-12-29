@@ -1,0 +1,25 @@
+{
+  "name": "shot-picker",
+  "version": "1.0.0",
+  "description": "初筛本地照片与视频，按场景归组，定位动作时间点，标星并导出选片清单。",
+  "keywords": [
+    "photography",
+    "video",
+    "culling",
+    "contact-sheet"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "选片助手 · Shot Picker",
+    "shortDescription": "按画面和动作找镜头，标星并导出照片与视频清单",
+    "longDescription": "将指定目录的照片和视频整理成可搜索的本地选片库。按场景浏览、并排比较相似画面，按动作跳到视频中的对应时间。支持只看新增、标星和导出清单，保留原片。",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "用 $shot-picker 初筛指定目录中的照片和视频，按场景归组，标出关键动作的时间点，生成可搜索的本地选片库。"
+    ]
+  }
+}

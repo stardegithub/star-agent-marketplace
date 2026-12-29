@@ -9,6 +9,12 @@
       "source": "./personal-rules",
       "description": "按需读取个人协作规则，明确何时可以改动文件、如何核实结论和检查差异。",
       "category": "Workflow"
+    },
+    {
+      "name": "shot-picker",
+      "source": "./shot-picker",
+      "description": "初筛本地照片与视频，按场景归组，定位动作时间点，标星并导出选片清单。",
+      "category": "Productivity"
     }
   ]
 }
