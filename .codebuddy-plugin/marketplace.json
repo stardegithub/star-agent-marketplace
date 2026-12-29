@@ -1,0 +1,15 @@
+{
+  "name": "star-agent-marketplace",
+  "owner": {
+    "name": "stardegithub"
+  },
+  "plugins": [
+    {
+      "name": "personal-rules",
+      "version": "1.0.0",
+      "source": "./personal-rules",
+      "description": "按需读取个人协作规则，明确何时可以改动文件、如何核实结论和检查差异。",
+      "category": "Workflow"
+    }
+  ]
+}

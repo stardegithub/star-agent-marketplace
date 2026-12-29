@@ -1,0 +1,27 @@
+{
+  "name": "personal-rules",
+  "version": "1.0.0",
+  "description": "按需读取个人协作规则，明确何时可以改动文件、如何核实结论和检查差异。",
+  "author": {
+    "name": "stardegithub"
+  },
+  "repository": "https://github.com/stardegithub/star-agent-marketplace.git",
+  "keywords": [
+    "workflow",
+    "rules"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Personal Rules",
+    "shortDescription": "在当前任务中应用个人协作和文件编辑规则",
+    "longDescription": "按需读取个人协作规则，明确何时可以改动文件、如何核实结论和检查差异。",
+    "developerName": "stardegithub",
+    "category": "Workflow",
+    "capabilities": [
+      "Read"
+    ],
+    "defaultPrompt": [
+      "请用 $personal-rules 核对本次任务的改动范围和验证步骤。"
+    ]
+  }
+}
